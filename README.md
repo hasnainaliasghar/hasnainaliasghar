@@ -64,9 +64,8 @@ me.say_hi()
 
 | 🔥 Project | 📝 Description | 🛠️ Tech |
 |---|---|---|
-| 🔗 [Galaxy Invadors]([https://github.com/hasnainaliasghar](https://github.com/hasnainaliasghar/Space-Invador---Pygame)) | *(👾 A classic arcade space shooter built with Python & Pygame. Destroy the alien fleet before they destroy you!)* | Python |
-| 🔗 [Project 2](https://github.com/hasnainaliasghar) | *(Add your project description here)* | C++ |
-| 🔗 [Project 3](https://github.com/hasnainaliasghar) | *(Add your project description here)* | Python |
+| 🔗 [GalaxyInvadors](https://github.com/hasnainaliasghar/Space-Invador---Pygame) | 👾 A classic arcade space shooter built with Python & Pygame. Destroy the alien fleet before they destroy you! | Python |
+| 🔗 [TodoList](https://github.com/hasnainaliasghar/Todo-List---Python-Project) | A simple task management web app built with Flask and SQLAlchemy. Add tasks, mark them as done, and delete completed ones — with persistent SQLite storage and a clean Bootstrap 5 UI. | Python |
 
 > 💡 *Tip: Replace the project names and descriptions above with your actual pinned repos!*
 
