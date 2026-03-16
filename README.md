@@ -64,7 +64,7 @@ me.say_hi()
 
 | 🔥 Project | 📝 Description | 🛠️ Tech |
 |---|---|---|
-| 🔗 [Project 1](https://github.com/hasnainaliasghar) | *(Add your project description here)* | Python |
+| 🔗 [Galaxy Invadors]([https://github.com/hasnainaliasghar](https://github.com/hasnainaliasghar/Space-Invador---Pygame)) | *(👾 A classic arcade space shooter built with Python & Pygame. Destroy the alien fleet before they destroy you!)* | Python |
 | 🔗 [Project 2](https://github.com/hasnainaliasghar) | *(Add your project description here)* | C++ |
 | 🔗 [Project 3](https://github.com/hasnainaliasghar) | *(Add your project description here)* | Python |
 
