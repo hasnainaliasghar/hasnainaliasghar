@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hasnain%20Ali%20Asghar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Student%20%7C%20Python%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=egg&color=gradient&customColorList=12,15,20&height=200&section=header&text=Hasnain%20Ali%20Asghar&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Student%20%7C%20Python%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" width="100%"/>
 
 </div>
 
@@ -112,6 +112,6 @@ me.say_hi()
 
 ### 💬 *"Every expert was once a beginner. Keep coding, keep growing!"* 🚀
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,15,20&height=120&section=footer" width="100%"/>
 
 </div>
