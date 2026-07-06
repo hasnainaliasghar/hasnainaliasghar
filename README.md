@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=egg&color=gradient&customColorList=12,15,20&height=200&section=header&text=Hasnain%20Ali%20Asghar&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Student%20%7C%20Python%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e293b,100:334155&height=160&section=header&text=Hasnain%20Ali%20Asghar&fontSize=38&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Student%20%7C%20Data%20Scientist%20%7C%20Machine%20Learning%20%7C%20AI%20Research&descAlignY=62&descSize=16&descColor=cbd5e1" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=600&lines=Hey+there!+I'm+Hasnain+%F0%9F%91%8B;Python+Developer+%7C+C%2B%2B+Enthusiast;Always+learning%2C+always+building+%F0%9F%9A%80;Turning+ideas+into+code+%F0%9F%92%BB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&random=false&width=650&lines=Hi%2C+I'm+Hasnain+%F0%9F%91%8B;Python+Developer+%7C+C%2B%2B+Enthusiast;Exploring+Data+Science+%26+Machine+Learning;Diving+into+AI+Research+%26+Deep+Learning;Turning+data+into+insights%2C+ideas+into+code)](https://git.io/typing-svg)
 
 </div>
 
@@ -17,11 +17,12 @@
 ```python
 class Hasnain:
     name       = "Hasnain Ali Asghar"
-    role       = "Student & Aspiring Developer"
+    role       = "Student | Aspiring Data Scientist & ML/AI Researcher"
     location   = "Pakistan 🇵🇰"
     languages  = ["Python", "C++"]
-    learning   = ["Data Structures", "Algorithms", "OOP"]
-    passion    = "Building projects that solve real problems"
+    focus      = ["Data Science", "Machine Learning", "AI Research"]
+    learning   = ["Data Structures", "Algorithms", "OOP", "Deep Learning"]
+    passion    = "Turning data into insights and ideas into working systems"
     fun_fact   = "I've been coding in Python for over a year — and I'm just getting started 🔥"
 
     def say_hi(self):
@@ -31,7 +32,7 @@ me = Hasnain()
 me.say_hi()
 ```
 
-> 🎓 I'm a **student developer** passionate about coding, problem-solving, and continuously expanding my skills. Over the past year, I've been diving deep into **Python** — building projects, exploring new concepts, and sharpening my logic with **C++**. Every day is a new opportunity to learn and grow!
+> 🎓 I'm a **student developer** passionate about coding, problem-solving, and continuously expanding my skills. Over the past year, I've been diving deep into **Python** — building projects, exploring new concepts, and sharpening my logic with **C++**. I'm now moving into **Data Science, Machine Learning, and AI Research**, and this space will soon feature projects and notes from that journey!
 
 ---
 
@@ -49,10 +50,17 @@ me.say_hi()
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+### Data Science & AI/ML
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
 ### Currently Exploring
 ![OOP](https://img.shields.io/badge/OOP-Concepts-blueviolet?style=for-the-badge)
 ![DSA](https://img.shields.io/badge/Data%20Structures-Algorithms-orange?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Python-Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![ML](https://img.shields.io/badge/Machine%20Learning-Fundamentals-brightgreen?style=for-the-badge)
+![AI Research](https://img.shields.io/badge/AI-Research-purple?style=for-the-badge)
 
 </div>
 
@@ -112,6 +120,6 @@ me.say_hi()
 
 ### 💬 *"Every expert was once a beginner. Keep coding, keep growing!"* 🚀
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,15,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:334155,100:1e293b&height=100&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
