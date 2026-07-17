@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e293b,100:334155&height=160&section=header&text=Hasnain%20Ali%20Asghar&fontSize=38&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Student%20%7C%20Data%20Scientist%20%7C%20Machine%20Learning%20%7C%20AI%20Research&descAlignY=62&descSize=16&descColor=cbd5e1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e293b,100:334155&height=160&section=header&text=Hasnain%20Ali%20Asghar&fontSize=38&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20ML%20%7C%20AI%20Research&descAlignY=62&descSize=16&descColor=cbd5e1" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&random=false&width=650&lines=Hi%2C+I'm+Hasnain+%F0%9F%91%8B;Python+Developer+%7C+C%2B%2B+Enthusiast;Exploring+Data+Science+%26+Machine+Learning;Diving+into+AI+Research+%26+Deep+Learning;Turning+data+into+insights%2C+ideas+into+code)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&random=false&width=650&lines=Hi%2C+I'm+Hasnain+%F0%9F%91%8B;Aspiring+AI+Engineer+%7C+ML+Enthusiast;Building+with+Python%2C+PyTorch+%26+LLMs;Exploring+Deep+Learning+%26+AI+Research;Turning+ideas+into+intelligent+systems)](https://git.io/typing-svg)
 
 </div>
 
@@ -14,15 +14,17 @@
 
 ## 🙋‍♂️ About Me
 
+> 🎓 **Computer Science undergraduate** transitioning into **AI Engineering, Data Science, Machine Learning, and AI Research**, passionate about building intelligent, real-world systems — from data pipelines to deployed ML/AI applications. Currently sharpening my skills in deep learning, LLMs, and applied AI engineering while exploring research topics and building out my project portfolio. Always open to connecting with fellow developers, researchers, and teams in AI/ML! 🚀
+
 ```python
 class Hasnain:
     name       = "Hasnain Ali Asghar"
-    role       = "Student | Aspiring Data Scientist & ML/AI Researcher"
+    role       = "Student | Aspiring AI Engineer, Data Scientist & ML Practitioner"
     location   = "Pakistan 🇵🇰"
     languages  = ["Python", "C++"]
-    focus      = ["Data Science", "Machine Learning", "AI Research"]
-    learning   = ["Data Structures", "Algorithms", "OOP", "Deep Learning"]
-    passion    = "Turning data into insights and ideas into working systems"
+    focus      = ["AI Engineering", "Data Science", "Machine Learning", "AI Research"]
+    learning   = ["Neural Networks", "LLMs", "MLOps", "Model Deployment"]
+    passion    = "Turning ideas into intelligent, working systems"
     fun_fact   = "I've been coding in Python for over a year — and I'm just getting started 🔥"
 
     def say_hi(self):
@@ -31,8 +33,6 @@ class Hasnain:
 me = Hasnain()
 me.say_hi()
 ```
-
-> 🎓 I'm a **student developer** passionate about coding, problem-solving, and continuously expanding my skills. Over the past year, I've been diving deep into **Python** — building projects, exploring new concepts, and sharpening my logic with **C++**. I'm now moving into **Data Science, Machine Learning, and AI Research**, and this space will soon feature projects and notes from that journey!
 
 ---
 
@@ -50,17 +50,25 @@ me.say_hi()
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### Data Science & AI/ML
+### Data Science & Machine Learning
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+### AI Engineering & LLMs
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### Currently Exploring
 ![OOP](https://img.shields.io/badge/OOP-Concepts-blueviolet?style=for-the-badge)
 ![DSA](https://img.shields.io/badge/Data%20Structures-Algorithms-orange?style=for-the-badge)
-![ML](https://img.shields.io/badge/Machine%20Learning-Fundamentals-brightgreen?style=for-the-badge)
-![AI Research](https://img.shields.io/badge/AI-Research-purple?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-brightgreen?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-Generative%20AI-purple?style=for-the-badge)
+![AI Research](https://img.shields.io/badge/AI-Research-red?style=for-the-badge)
 
 </div>
 
