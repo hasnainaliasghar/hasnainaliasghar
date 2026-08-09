@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&random=false&width=650&lines=Hi%2C+I'm+Hasnain+%F0%9F%91%8B;Aspiring+AI+Engineer+%7C+ML+Enthusiast;Building+with+Python%2C+PyTorch+%26+LLMs;Exploring+Deep+Learning+%26+AI+Research;Turning+ideas+into+intelligent+systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&random=false&width=650&lines=Hi%2C+I'm+Hasnain+%F0%9F%91%8B;AI+Engineer+%7C+ML+Practitioner;Building+with+Python%2C+PyTorch+%26+LLMs;Exploring+Deep+Learning+%26+AI+Research;Turning+ideas+into+intelligent+systems)](https://git.io/typing-svg)
 
 </div>
 
@@ -19,7 +19,7 @@
 ```python
 class Hasnain:
     name       = "Hasnain Ali Asghar"
-    role       = "Student | Aspiring AI Engineer, Data Scientist & ML Practitioner"
+    role       = "Student | AI Engineer, Data Scientist & ML Practitioner"
     location   = "Pakistan 🇵🇰"
     languages  = ["Python", "C++"]
     focus      = ["AI Engineering", "Data Science", "Machine Learning", "AI Research"]
@@ -86,14 +86,6 @@ me.say_hi()
 ---
 
 ## 📊 GitHub Stats
-
-<div align="center">
- 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=hasnainaliasghar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=1800"/>
-&nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasnainaliasghar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
- 
-</div>
 
 <div align="center">
 
