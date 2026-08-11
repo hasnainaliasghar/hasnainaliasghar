@@ -89,6 +89,13 @@ me.say_hi()
 
 <div align="center">
 
+<img src="https://github-stats-extended.vercel.app/api?username=hasnainaliasghar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&custom_title=Hasnain's+Stats&show=prs_merged_percentage,prs_reviewed" width="49%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hasnainaliasghar&layout=compact&theme=tokyonight&hide_border=true" width="35%"/>
+
+</div>
+
+<div align="center">
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=hasnainaliasghar&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
 
 </div>
@@ -96,6 +103,12 @@ me.say_hi()
 <div align="center">
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hasnainaliasghar&theme=tokyo-night&hide_border=true)
+
+</div>
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=hasnainaliasghar&color=64748b&style=flat)
 
 </div>
 
